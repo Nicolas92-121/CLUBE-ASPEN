@@ -1,3 +1,4 @@
+
 // Dados do Cloudinary (Dashboard e Settings > Upload)
 // cloudName: aparece no topo do Dashboard
 // uploadPreset: crie em Settings > Upload > Upload presets, em modo "Unsigned"
